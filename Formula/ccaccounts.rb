@@ -2,8 +2,8 @@ class Ccaccounts < Formula
   desc "Run several Claude Code accounts side by side with a shared setup you choose"
   homepage "https://github.com/cafercangundogdu/ccaccounts"
   url "https://github.com/cafercangundogdu/ccaccounts.git",
-      tag:      "v0.1.0",
-      revision: "6abdd412d0e18848fb735a2797c5165f1673cacc"
+      tag:      "v0.2.0",
+      revision: "51a739f762dd2a2197caabdd134f752cc43fbbc1"
   license "MIT"
   head "https://github.com/cafercangundogdu/ccaccounts.git", branch: "main"
 
